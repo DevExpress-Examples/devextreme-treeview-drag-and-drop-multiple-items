@@ -1,5 +1,5 @@
-import { Component, ViewChild, Input, ChangeDetectionStrategy } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, ViewChild, Input } from '@angular/core';
+
 import { DataService } from 'src/app/services/data.service';
 import { DxSortableModule, DxTreeViewComponent, DxTreeViewModule } from 'devextreme-angular';
 import { DxSortableTypes } from 'devextreme-angular/ui/sortable';
@@ -14,8 +14,7 @@ interface TreeFieldExpr {
   selector: 'tree-view-plain',
   templateUrl: './tree-view-plain.component.html',
   standalone: true,
-  changeDetection: ChangeDetectionStrategy.Eager,
-  imports: [CommonModule, DxTreeViewModule, DxSortableModule],
+  imports: [DxTreeViewModule, DxSortableModule],
 })
 export class TreeViewPlainComponent {
   @ViewChild('treeView') treeView!: DxTreeViewComponent;

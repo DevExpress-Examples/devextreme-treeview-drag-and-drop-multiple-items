@@ -8,9 +8,11 @@
   dragTemplate="draggedItemsTemplate"
 >
   <div *dxTemplate="let dragData of 'draggedItemsTemplate'">
-    <div *ngFor="let node of dragData.itemData">
-      <div class="dragged-item">{{ node.text }}</div>
-    </div>
+    @for (node of dragData.itemData; track node) {
+      <div>
+        <div class="dragged-item">{{ node.text }}</div>
+      </div>
+    }
   </div>
   <dx-tree-view
     #treeView
