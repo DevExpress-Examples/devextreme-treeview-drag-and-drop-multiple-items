@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import DxTabPanel, { DxItem } from 'devextreme-vue/tab-panel';
 import DxSwitch from 'devextreme-vue/switch';
 import TreeViewPlain from './TreeViewPlain.vue';
